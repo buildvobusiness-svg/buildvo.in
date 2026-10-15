@@ -1,0 +1,31 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+model Lead {
+  id String @id
+  createdAt DateTime @default(now())
+  name String
+  email String
+  company String
+  phone String
+  service String
+  budget String
+  description String
+  source String
+  consentAt DateTime @default(now())
+  consentVersion String @default("2026-10-15")
+  emailStatus String @default("PENDING")
+  webhookStatus String @default("PENDING")
+  @@index([createdAt])
+  @@index([emailStatus])
+}
+model RateWindow {
+  key String @id
+  count Int @default(1)
+  expiresAt DateTime
+  @@index([expiresAt])
+}

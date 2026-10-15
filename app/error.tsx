@@ -1,0 +1,2 @@
+'use client';
+export default function ErrorPage({reset}:{error:Error;reset:()=>void}){return <section className="page-hero container" style={{minHeight:'60vh'}}><span className="eyebrow">A temporary interruption</span><h1>Let’s try that <em>again.</em></h1><p>The page could not finish loading. Please retry, or contact Buildvo if the problem continues.</p><button className="button button-primary" style={{marginTop:25}} onClick={reset}>Try again ↗</button></section>;}

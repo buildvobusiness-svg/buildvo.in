@@ -1,0 +1,46 @@
+---
+title: "How to add AI to your CRM without a rebuild"
+description: "Start with one useful AI-assisted CRM task, connect approved data, keep permissions outside the model, and evaluate results before expanding."
+date: "2026-10-10"
+author: "Buildvo editorial"
+tags: ["AI automation", "CRM", "Engineering"]
+cover: "type:ai"
+readingTime: "5 min read"
+category: "Applied AI"
+---
+
+You can often add AI to an existing CRM through its APIs and approved data exports. Start with a bounded assisted task, such as drafting an activity summary, and preserve the CRM as the source of truth.
+
+The first step is not choosing a model. It is deciding what useful output looks like, what information may be used, and who reviews the result before it affects a customer or record.
+
+## Which task should come first?
+
+Choose work that is repeated, time-consuming, and easy for a person to assess. Summarizing an account history, proposing fields from a document, or drafting a reply can be practical candidates. A task with clear source material and a review step is easier to evaluate than an open-ended assistant.
+
+Keep exact calculations, access decisions, and final business rules in ordinary application code. A model can help interpret unstructured text, but it should not become the authority for whether a user may see a record or approve a transaction.
+
+## How should the CRM connect to the model?
+
+Create a narrow integration that retrieves only the permitted context for the selected task. Apply the current user’s access rules before sending information to a provider. Do not assume that a model will enforce authorization because a prompt tells it to.
+
+Record which provider and configuration are used, and review its data-handling options for your requirements. Keep credentials on the server. Avoid sending unrelated customer records simply because they are easy to include.
+
+## What does a useful review screen show?
+
+Show the proposed output alongside its sources. For an activity summary, link to the events it summarizes. For extracted document fields, show the relevant page or passage and flag values that need attention.
+
+Label generated material clearly. Let the reviewer edit, reject, or regenerate a draft without silently replacing the original record. Sending an email or updating a consequential field should require the confirmation appropriate to that workflow.
+
+## How do you test whether it is good enough?
+
+Collect representative examples, including incomplete records, conflicting information, and text that tries to redirect the assistant. Define what an acceptable answer must include and what it must avoid. Review failures before adding more features.
+
+Measure practical behavior: whether sources support the output, whether key facts are omitted, how often a reviewer must correct it, and what happens when the provider is unavailable. Cost and response time also need to fit the task.
+
+## How should the feature fail?
+
+The original CRM workflow should remain available. A failed summary request should not block someone from reading the activity history. An uncertain extraction should ask for review instead of inventing a required value.
+
+Treat model output and retrieved documents as untrusted input to the application. Validate structured results, restrict tools, and log enough operational information to investigate problems without collecting unnecessary sensitive content.
+
+Explore [AI integration and automation](/services/ai-integration-automation) for a scoped approach, or [custom CRM development](/services/custom-crm-development) if the underlying records and workflow need attention first.

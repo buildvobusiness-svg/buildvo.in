@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { handleLead,type LeadDependencies } from '../lib/lead-handler';
+import { leadSchema,intentToService } from '../lib/lead-schema';
+const valid={name:'Sample Person',email:'sample@example.com',company:'Example company',phone:'+1 555 123 4567',service:'custom-crm-development',budget:'Help me scope it',description:'We need to connect inquiries to project approvals.',source:'Search',consent:true,website:'',token:'test-token',submissionId:'9da0d958-f35c-4ae4-8b47-17724f457cbd'};
+const deps=(override:Partial<LeadDependencies>={}):LeadDependencies=>({configured:true,allowedOrigins:['https://buildvo.com'],allowedHostnames:['buildvo.com'],verify:async()=>({success:true,hostname:'buildvo.com',action:'contact'}),rateLimit:async()=>true,save:async()=>{},...override});
+const request=(body:unknown=valid,origin='https://buildvo.com')=>new Request('https://buildvo.com/api/leads',{method:'POST',headers:{'Content-Type':'application/json',origin},body:JSON.stringify(body)});
+test('a valid inquiry is saved before success',async()=>{let saved=false;const response=await handleLead(request(),deps({save:async()=>{saved=true;}}));assert.equal(response.status,201);assert.equal(saved,true);});
+test('missing configuration fails closed',async()=>{let called=false;const response=await handleLead(request(),deps({configured:false,save:async()=>{called=true;}}));assert.equal(response.status,503);assert.equal(called,false);});
+test('invalid fields and missing consent are rejected',async()=>{assert.equal(leadSchema.safeParse({...valid,email:'no',consent:false}).success,false);assert.equal((await handleLead(request({...valid,description:'short'}),deps())).status,400);});
+test('a syntactically valid but unavailable service is rejected',async()=>{assert.equal((await handleLead(request({...valid,service:'unknown-service'}),deps())).status,400);});
+test('cross-origin submissions cannot reach storage',async()=>{assert.equal((await handleLead(request(valid,'https://untrusted.example'),deps())).status,403);});
+test('honeypot rejects before captcha or storage',async()=>{let verified=false;const response=await handleLead(request({...valid,website:'spam'}),deps({verify:async()=>{verified=true;return {success:true};}}));assert.equal(response.status,400);assert.equal(verified,false);});
+test('captcha must bind to expected hostname and action',async()=>{for(const check of [{success:false},{success:true,hostname:'elsewhere.example',action:'contact'},{success:true,hostname:'buildvo.com',action:'login'}])assert.equal((await handleLead(request(),deps({verify:async()=>check}))).status,400);});
+test('rate limit and database failures do not produce success',async()=>{assert.equal((await handleLead(request(),deps({rateLimit:async()=>false}))).status,429);assert.equal((await handleLead(request(),deps({save:async()=>{throw new Error('database unavailable');}}))).status,503);});
+test('oversized submissions are rejected before parsing',async()=>{assert.equal((await handleLead(request({...valid,description:'a'.repeat(25000)}),deps())).status,413);});
+test('contact intent maps only to real service options',()=>{assert.equal(intentToService('crm'),'custom-crm-development');assert.equal(intentToService('mobile-app-development'),'mobile-app-development');assert.equal(intentToService('unknown'),'not-sure');});

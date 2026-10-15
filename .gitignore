@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.next-preview/
+.openai/preview-routes/
+.openai/preview-reports/
+out/
+dist/
+.env*
+!.env.example
+*.tsbuildinfo
+test-results/
+*.tar.gz
+*.tgz
+*.log
+.openai/local/

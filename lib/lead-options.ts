@@ -1,0 +1,2 @@
+export const budgets = ['Under $5,000', '$5,000–$10,000', '$10,000–$25,000', '$25,000–$50,000', '$50,000+', 'Help me scope it'] as const;
+export function intentToService(intent:string){return ({crm:'custom-crm-development',automation:'ai-integration-automation',design:'ui-ux-design',team:'dedicated-development-team'} as Record<string,string>)[intent]||(/^[a-z]+(?:-[a-z]+)+$/.test(intent)?intent:'not-sure');}
