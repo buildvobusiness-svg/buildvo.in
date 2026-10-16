@@ -30,5 +30,5 @@ export function Dashboard({ compact = false, initialTab = 'Pipeline' }: { compac
 }
 
 export function DashboardVisual({ variant = 'default' }: { variant?: string }) {
-  return <div className={`dashboard-visual visual-${variant}`}><div className="visual-orbit orbit-one"/><div className="visual-orbit orbit-two"/><div className="visual-cross cross-one">+</div><div className="visual-cross cross-two">+</div><div className="visual-top-label"><span>BUILT FOR THE WAY YOU WORK</span><span>01 — 03</span></div><Dashboard compact/><div className="visual-caption"><span><span className="status-dot"/> ONE CONNECTED WORKSPACE</span><span>CONCEPT INTERFACE</span></div></div>;
+  return <div className={`dashboard-visual visual-${variant}`}><div className="visual-top-label"><span>BUILT FOR THE WAY YOU WORK</span><span>01 — 03</span></div><Dashboard compact/><div className="visual-caption"><span><span className="status-dot"/> ONE CONNECTED WORKSPACE</span><span>CONCEPT INTERFACE</span></div></div>;
 }
