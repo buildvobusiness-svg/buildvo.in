@@ -1,0 +1,17 @@
+export const serviceSummaries: Record<string, string> = {
+  'custom-crm-development': 'Leads, follow-ups and quotes in one record.',
+  'custom-software-development': 'Replace the spreadsheet running the operation.',
+  'web-application-development': 'Accounts and portals for customers and vendors.',
+  'erp-software-development': 'Connect stock, purchasing and approvals.',
+  'saas-development': 'Subscriptions, onboarding and account permissions.',
+  'mvp-development': 'Build the first workflow customers can use.',
+  'mobile-app-development': 'iOS and Android tools for work on the move.',
+  'application-modernization': 'Update an existing system without losing its records.',
+  'dedicated-development-team': 'Development capacity for your product backlog.',
+  'ui-ux-design': 'Map the task, then design the screens.',
+  'website-design-development': 'Websites with a clear path from visit to enquiry.',
+  'saas-dashboard-design': 'Make reports and admin screens easier to use.',
+  'ai-integration-automation': 'Document extraction and reviewable AI summaries.',
+  'ai-chatbot-development': 'Answers from your content, with a human handoff.',
+  'workflow-automation': 'Connect the tools your team already uses.',
+};
