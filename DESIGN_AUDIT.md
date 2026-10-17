@@ -1,4 +1,6 @@
-# Buildvo design audit and proposed direction
+# Archived editorial audit
+
+Superseded on 17 October 2026 by the user's Golden Hour brief. This file records the previous direction only. See [GOLDEN_HOUR_AUDIT.md](./GOLDEN_HOUR_AUDIT.md) for the active audit and review sequence.
 
 Date: 16 October 2026 (Asia/Calcutta). Status: **awaiting design approval; no application code changed**.
 
