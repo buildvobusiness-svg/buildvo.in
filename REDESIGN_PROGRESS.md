@@ -1,35 +1,38 @@
-# Editorial redesign — review checkpoint
+# Golden Hour — foundations review
 
-Direction A was approved with “build it”. This is the Home hero checkpoint, following the section-by-section review sequence in the supplied brief. The full redesign is not complete.
+17 October 2026. The current Golden Hour brief supersedes the previous editorial direction. **Steps 1 and 2 are implemented; awaiting the requested Step 2 approval.** The website redesign as a whole is not complete.
 
-## Completed
+## Review
 
-- Self-hosted Latin Schibsted Grotesk 600, Hanken Grotesk 400/500 and IBM Plex Mono 500 through `next/font/local`.
-- Paper, ink and vermilion tokens; 4px corners; hairlines; removal of gradients, glow, blur, decorative marquees, cursor effects, smooth-scroll interception and repeated italic heading accents.
-- Primary buttons use ink labels on vermilion to meet normal-text AA contrast. Small links use ink with an accent underline on hover.
-- Shared navigation with all 15 services, specific short descriptions, a mobile dialog and keyboard dismissal. Dense footer with the supplied email and phone, legal links and all service/industry routes. No invented founder, address, reviews or client proof.
-- Two-line Home headline and a larger interactive CRM concept. Six fictional records drive the pipeline, contacts and reports. Search, owner filtering, empty-state recovery and record selection work. The initial $96,000 total is a sum of those records, not a claim about Buildvo.
-- Existing contact form logic, metadata and schema retained. Updated the existing browser audit to recognize the new hero controls.
+- Local foundation review: http://localhost:3000/design-preview
+- Current site with the new shared foundation: http://localhost:3000
+- The review page demonstrates typography, palette, glass, buttons, radius scale and theme control. It is noindex, not in the sitemap, and returns 404 outside development. It is not the proposed Home layout.
+- Screenshots: `test-results/golden-hour/foundations-light-1440.png`, `foundations-dark-1440.png`, `foundations-light-390.png`, `foundations-dark-390.png`. Matching Home viewport screenshots are in the same directory.
 
-## Validation at this checkpoint
+## Implemented
 
-- `npm run typecheck`: pass.
-- `npm run check:content`: pass.
-- `node scripts/check-redesign-hero.mjs`: pass.
-- Home has no horizontal overflow at 360, 390, 768, 1024 or 1440px.
-- Visible interactive elements in the hero, closed header and footer are at least 44px in both dimensions at those sizes.
-- Axe WCAG A/AA checks: zero violations in the hero/header/footer at 390 and 1440px, and in the open desktop service menu.
-- Demo totals, combined filters, contact records, stage reports, selected-record details and keyboard tabs checked.
-- Desktop/mobile navigation and Escape checked. Contact intent selection, inline validation and email-draft preparation checked without sending a message.
-- No browser runtime errors in these checks.
-- Source scan of application components/styles finds no gradients, box/text shadows, backdrop filters, HeroGlow, Lenis or marquees.
+- Updated audit in `GOLDEN_HOUR_AUDIT.md`; old `DESIGN_AUDIT.md` explicitly archived. Updated missing-content/evidence checklist.
+- Supplied light/dark color tokens and Tailwind 4 CSS theme in `app/tokens.css`. Removed the previous palette declarations.
+- Self-hosted Newsreader normal/italic variable fonts, Hanken Grotesk 400/500/600, and JetBrains Mono via `next/font/local`, all with swap.
+- Shared radius scale, dark primary pills with circular arrows, copper focus rings, consistent label type and rounded product frames.
+- Glass/strong glass/dark glass, solid unsupported-browser fallback, lower blur on mobile and reduced-motion/slow-update devices. Glass is demonstrated only over licensed architecture photography, with two blurred surfaces and no decorative gradients.
+- Light-default theme, pre-paint stored preference, keyboard-operable toggle, cross-tab synchronization and storage-unavailable fallback. Final dock placement remains Step 4.
+- Local photo derivatives with source attribution; 67KB desktop and 40KB mobile. No reference photos, fictional people, awards, statistics or client claims added.
 
-Screenshots and the browser report are in the ignored `test-results/redesign/` directory. The local development site is `http://127.0.0.1:3000`.
+## Verified
 
-## Remaining
+- TypeScript and content checks pass.
+- `npm run build` passes, including all 52 generated pages. A temporary production server returns 200 for Home and sitemap, and 404 for `/design-preview`; the review route is absent from sitemap. The temporary server was stopped after verification.
+- `scripts/check-foundations.mjs`: 28 viewport checks covering Home and the preview in both themes at 360, 390, 768, 1024, 1280, 1440 and 1920px; no horizontal overflow.
+- 14 route/theme smoke checks across service, industry, contact, company, process, work and insights pages; correct HTTP 200, one H1, and persistent theme.
+- Axe WCAG A/AA: no violations in the preview or current header/hero/footer at 390 and 1440px, in both themes. This is scoped verification, not a full-site accessibility certification.
+- Theme persists through reload/navigation, supports keyboard use and invalid-preference fallback. Home remains readable with JavaScript disabled. Actual stage radius and computed backdrop blur checked.
+- Existing `scripts/check-redesign-hero.mjs` passes: demo filters/totals/tabs/record details, all 15 service links, Escape/focus return, mobile dialog, contact intent, validation and email draft. No message sent.
+- No runtime errors in these browser checks. Rendered desktop/mobile screenshots inspected.
+- Full production Lighthouse/Core Web Vitals and all-route final QA remain Step 10.
 
-Await feedback on the Home hero, as requested in the brief. Then redesign the remaining Home sections individually, the service template and service pages, industries, concepts, company, process, insights and contact. Complete the copy rewrite and real industry imagery. Replace the older dashboard concepts elsewhere with distinct, consistent screens.
+## Next approval and remaining work
 
-The wider site still contains layouts and copy from the original implementation. Full-route production, performance, SEO and accessibility QA belongs to the final stage; this checkpoint does not claim the requested Lighthouse targets. The hosted version has not been updated with this incomplete redesign.
+The user explicitly requested: “Tokens … Screenshot. Wait for approval.” Stop here for review. Next is the original circular badge/wordmark options, favicon, OG template and `BRAND.md`, followed by the user's brand choice. The old OG route retains its old font dependency until that checkpoint.
 
-`NEEDS_FROM_ME.md` continues to track missing real project evidence, founder details/photos and unconfirmed business commitments. Concept content stays explicitly identified as fictional until replaced.
+Then proceed through floating navigation/dock, the photographic Home hero, remaining Home sections one at a time, all templates, copy and imagery, and final QA. Existing routes, forms, analytics/consent and SEO are retained. No hosted deployment is performed at this unfinished local review checkpoint.

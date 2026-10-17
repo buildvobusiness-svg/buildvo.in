@@ -1,0 +1,143 @@
+/* Golden Hour — shared color, type, surface, and radius foundations. */
+@theme inline {
+  --color-background: var(--mist);
+  --color-foreground: var(--ink);
+  --color-mist: var(--mist);
+  --color-sand: var(--sand);
+  --color-cream: var(--cream);
+  --color-stone: var(--stone);
+  --color-taupe: var(--taupe);
+  --color-charcoal: var(--charcoal);
+  --color-copper: var(--copper);
+  --color-gold: var(--gold);
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--ink-2);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-figures);
+  --font-heading: var(--font-display);
+  --radius-input: 12px;
+  --radius-small: 20px;
+  --radius-card: 28px;
+  --radius-stage: 40px;
+  --radius-pill: 999px;
+}
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+:root {
+  --mist: #D9D3C8;
+  --sand: #EDE7DC;
+  --cream: #F7F3EC;
+  --stone: #CFC6B8;
+  --taupe: #8A7E70;
+  --charcoal: #1B1A18;
+  --charcoal-2: #262421;
+  --copper: #B5653A;
+  --gold: #E3B27A;
+  --ink: #1B1A18;
+  --ink-2: #5E574E;
+  --ink-on-dark: #F2ECE2;
+  --dim-on-dark: #A79F93;
+  --glass-light: rgba(250, 246, 240, .58);
+  --glass-light-strong: rgba(250, 246, 240, .78);
+  --glass-dark: rgba(27, 26, 24, .48);
+  --glass-dark-strong: rgba(27, 26, 24, .84);
+  --glass-edge: rgba(255, 255, 255, .45);
+  --glass-edge-dark: rgba(255, 255, 255, .14);
+  --scrim: linear-gradient(to top, rgba(20, 18, 15, .55), rgba(20, 18, 15, 0));
+  --shadow-glass: 0 20px 60px rgba(30, 24, 16, .18), inset 0 1px 0 rgba(255, 255, 255, .5);
+  --shadow-glass-dark: 0 20px 60px rgba(30, 24, 16, .18), inset 0 1px 0 var(--glass-edge-dark);
+  --glass-blur: 22px;
+  --radius-input: 12px;
+  --radius-small: 20px;
+  --radius-card: 28px;
+  --radius-stage: 40px;
+  --radius-pill: 999px;
+  --space-unit: 8px;
+  --space-related: 64px;
+  --space-topic: 128px;
+
+  /* Existing components use these aliases while their layouts are reviewed. */
+  --paper: var(--sand);
+  --surface: var(--cream);
+  --line: var(--stone);
+  --accent: var(--copper);
+  --accent-ink: var(--charcoal);
+  --band: var(--charcoal);
+  --band-text: var(--ink-on-dark);
+  --bg: var(--paper);
+  --bg-raised: var(--surface);
+  --bg-card: var(--surface);
+  --text: var(--ink);
+  --text-dim: var(--ink-2);
+  --light: var(--paper);
+  --success: var(--ink);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-figures);
+  --radius: var(--radius-input);
+  color-scheme: light;
+}
+
+[data-theme=dark] {
+  --mist: #121110;
+  --sand: #181714;
+  --cream: #201E1B;
+  --ink: #F2ECE2;
+  --ink-2: #A79F93;
+  --line: #5E574E;
+  --glass-light: rgba(38, 36, 33, .55);
+  --glass-light-strong: rgba(38, 36, 33, .88);
+  --glass-edge: rgba(255, 255, 255, .12);
+  --shadow-glass: var(--shadow-glass-dark);
+  color-scheme: dark;
+}
+
+/* Only place glass on a photographic stage. Use solid cards elsewhere. */
+.glass {
+  background: var(--glass-light);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(140%);
+  border: 1px solid var(--glass-edge);
+  box-shadow: var(--shadow-glass);
+  border-radius: var(--radius-card);
+  color: var(--ink);
+}
+
+.glass-strong { background: var(--glass-light-strong); }
+.glass-dark {
+  background: var(--glass-dark-strong);
+  border-color: var(--glass-edge-dark);
+  box-shadow: var(--shadow-glass-dark);
+  color: var(--ink-on-dark);
+}
+
+.stage-frame {
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--radius-stage);
+  overflow: clip;
+  background: var(--sand);
+}
+
+.surface-card { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius-card); }
+.headline-accent { color: var(--copper); font-weight: inherit; }
+.display-number { font-family: var(--font-display), serif; font-weight: 400; font-variant-numeric: tabular-nums; }
+.photo-grade { filter: saturate(.72) sepia(.12) contrast(.94); }
+.photo-scrim { background: var(--scrim); }
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: var(--cream); }
+  .glass-dark { background: var(--charcoal); }
+}
+
+@media (max-width: 767px), (prefers-reduced-motion: reduce), (update: slow) {
+  :root { --glass-blur: 12px; }
+}
+
+@media (max-width: 767px) {
+  :root { --radius-stage: 28px; }
+}

@@ -1,5 +1,7 @@
 # Buildvo
 
+The active redesign is **Golden Hour**, currently at its requested foundations approval checkpoint. Review it locally at `/design-preview`; see [REDESIGN_PROGRESS.md](./REDESIGN_PROGRESS.md) and [GOLDEN_HOUR_AUDIT.md](./GOLDEN_HOUR_AUDIT.md). The photographic page layouts and new brand assets follow later approval stages.
+
 A Next.js App Router marketing website with 15 service pages, 7 industry pages, 3 clearly labeled concept studies, 6 MDX articles, company/process/careers/contact/legal pages, and a searchable true 404.
 
 ## Run locally
@@ -18,7 +20,7 @@ Production: `npm run build`, then `npm start`. The marketing pages are staticall
 
 ## What is ready
 
-- Dark editorial design with local Instrument Serif, Geist, and JetBrains Mono fonts.
+- Light-default Golden Hour foundations with local Newsreader, Hanken Grotesk and JetBrains Mono, plus persistent dark mode. Existing page compositions are awaiting their staged redesign.
 - Responsive layouts, full-screen mobile navigation, keyboard-operable menus and CRM tabs, reduced-motion support, scroll reveals, and desktop Lenis scrolling.
 - Interactive pipeline/contacts/reports concept, search, reporting-period toggle, service hover previews, portfolio filters, article categories, FAQ disclosures, timezone clocks, 404 search, and downloadable planning documents.
 - Email and WhatsApp use the owner's supplied details. The WhatsApp number assumes India's +91 country code based on the supplied Indore location.

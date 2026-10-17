@@ -1,43 +1,5 @@
 @import "tailwindcss";
-@theme inline {
-  --color-background: var(--paper);
-  --color-foreground: var(--ink);
-  --color-paper: var(--paper);
-  --color-surface: var(--surface);
-  --color-ink: var(--ink);
-  --color-muted: var(--ink-2);
-  --color-line: var(--line);
-  --color-accent: var(--accent);
-  --font-sans: var(--font-body);
-  --font-mono: var(--font-figures);
-  --font-heading: var(--font-display);
-}
-
-:root {
-  --paper: #F4F3EF;
-  --surface: #FFFFFF;
-  --ink: #14161B;
-  --ink-2: #5B5F68;
-  --line: #DAD8D0;
-  --accent: #E4472B;
-  --accent-ink: var(--ink);
-  --band: #14161B;
-  --band-text: #ECEAE4;
-  --bg: var(--paper);
-  --bg-raised: var(--surface);
-  --bg-card: var(--surface);
-  --text: var(--ink);
-  --text-dim: var(--ink-2);
-  --light: var(--paper);
-  --success: var(--ink);
-  --font-sans: var(--font-body);
-  --font-mono: var(--font-figures);
-  --space-unit: 8px;
-  --space-related: 64px;
-  --space-topic: 128px;
-  --radius: 4px;
-  color-scheme: light;
-}
+@import "./tokens.css";
 
 * {
   box-sizing: border-box;
@@ -49,11 +11,11 @@ html {
 
 body {
   margin: 0;
-  background: var(--paper);
+  background: var(--mist);
   color: var(--ink);
   font-family: var(--font-body),sans-serif;
   font-size: 17px;
-  line-height: 1.65;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -62,18 +24,19 @@ h1, h2, h3, p {
 }
 
 h1, h2 {
-  font-family: var(--font-display),sans-serif;
-  font-weight: 600;
+  font-family: var(--font-display), serif;
+  font-weight: 400;
+  font-variation-settings: 'opsz' 72;
   letter-spacing: -.02em;
-  line-height: 1.08;
+  line-height: 1.02;
 }
 
 h1 {
-  font-size: clamp(36px,5vw,72px);
+  font-size: clamp(44px,6vw,96px);
 }
 
 h2 {
-  font-size: clamp(30px,3.3vw,48px);
+  font-size: clamp(36px,4.2vw,64px);
 }
 
 h3 {
@@ -131,7 +94,7 @@ img {
 
 :focus-visible {
   outline: 2px solid var(--accent);
-  outline-offset: 5px;
+  outline-offset: 3px;
 }
 
 input:focus-visible, select:focus-visible, textarea:focus-visible {
@@ -149,8 +112,8 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 
 .eyebrow {
   font-family: var(--font-mono),monospace;
-  text-transform: none;
-  letter-spacing: 0;
+  text-transform: uppercase;
+  letter-spacing: .08em;
   font-size: 12px;
   line-height: 1.5;
   font-weight: 500;
@@ -175,7 +138,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   flex-shrink: 0;
   width: 5px;
   height: 5px;
-  border-radius: 50%;
+  border-radius: var(--radius-pill);
   background: var(--accent);
 }
 
@@ -242,18 +205,50 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   border: 1px solid transparent;
   transition: background .2s,border-color .2s;
   font-weight: 500;
-  border-radius: var(--radius);
+  border-radius: var(--radius-pill);
 }
 
 .button-primary {
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--charcoal);
+  color: var(--ink-on-dark);
+  border-color: var(--taupe);
 }
 
 .button-primary:hover {
-  background: var(--accent);
-  color: var(--accent-ink);
-  border-color: var(--ink);
+  background: var(--charcoal-2);
+  color: var(--ink-on-dark);
+  border-color: var(--copper);
+}
+
+.button-primary > svg {
+  width: 30px;
+  height: 30px;
+  padding: 7px;
+  border-radius: var(--radius-pill);
+  background: var(--ink-on-dark);
+  color: var(--charcoal);
+  transition: transform .2s, background .2s;
+}
+
+.button-primary:hover > svg { background: var(--copper); transform: translateX(2px); }
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.theme-toggle:hover { border-color: var(--copper); }
+.theme-toggle[aria-pressed=true] { border-color: var(--copper); }
+
+@media (max-width: 600px) {
+  .header-actions .header-book { display: none; }
 }
 
 .button-secondary {
@@ -348,7 +343,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   display: flex;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 7px;
+  border-radius: var(--radius-input);
   overflow: hidden;
   font-family: var(--font-sans);
   min-width: 0;
@@ -370,7 +365,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .dash-mark {
-  font-family: var(--font-display);
+  font-family: var(--font-body), sans-serif;
   font-size: 26px;
   color: var(--text);
   position: relative;
@@ -400,7 +395,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   border: 1px solid var(--line);
   background: var(--surface);
   color: var(--ink-2);
-  border-radius: 50%;
+  border-radius: var(--radius-pill);
   width: 21px;
   height: 21px;
   display: grid;
@@ -469,7 +464,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   gap: 8px;
   align-items: center;
   padding: 8px 8px;
-  border-radius: 3px;
+  border-radius: var(--radius-input);
   white-space: nowrap;
 }
 
@@ -483,7 +478,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .dash-stats>div {
   border: 1px solid var(--line);
   background: var(--surface);
-  border-radius: 3px;
+  border-radius: var(--radius-input);
   padding: 16px 8px;
 }
 
@@ -631,7 +626,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 
 .chart-bar {
   background: var(--ink);
-  border-radius: 2px 2px 0 0;
+  border-radius: var(--radius-input) var(--radius-input) 0 0;
   position: relative;
   transform-origin: bottom;
 }
@@ -710,7 +705,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   width: 23px;
   display: grid;
   place-items: center;
-  border-radius: 4px;
+  border-radius: var(--radius-input);
   font-size: 7px;
   font-weight: 500;
   background: var(--paper);
@@ -755,7 +750,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   font-size: 12px;
   color: var(--ink-2);
   border: 1px solid var(--line);
-  border-radius: 3px;
+  border-radius: var(--radius-input);
   padding: 2px 8px;
   white-space: nowrap;
   border-color: var(--line);
@@ -795,7 +790,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .dash-bottom i {
   width: 3px;
   height: 3px;
-  border-radius: 50%;
+  border-radius: var(--radius-pill);
   background: var(--surface);
 }
 
@@ -805,7 +800,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   gap: 8px;
   border: 1px solid var(--line);
   padding: 8px 8px;
-  border-radius: 3px;
+  border-radius: var(--radius-input);
   color: var(--ink-2);
 }
 
@@ -873,7 +868,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .report-track {
   height: 5px;
   background: var(--surface);
-  border-radius: 2px;
+  border-radius: var(--radius-input);
   overflow: hidden;
 }
 
@@ -942,9 +937,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .service-row h3 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 35px;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .service-row>p {
@@ -1178,7 +1173,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .case-screen .dashboard {
-  border-radius: 5px;
+  border-radius: var(--radius-input);
 }
 
 .cover-open {
@@ -1191,7 +1186,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   display: grid;
   place-items: center;
   background: var(--surface);
-  border-radius: 50%;
+  border-radius: var(--radius-pill);
 }
 
 .case-info {
@@ -1213,10 +1208,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .case-info h3 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 33px;
   margin-top: 16px;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .case-info h3 a:hover {
@@ -1250,7 +1245,6 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .light-band {
   background: var(--surface);
   color: var(--ink);
-  color-scheme: light;
 }
 
 .light-band em {
@@ -1403,9 +1397,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .engagement-grid h3 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 35px;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .engagement-grid p {
@@ -1677,14 +1671,14 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .article-cover-title {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: clamp(30px,3.1vw,44px);
   line-height: 1.03;
   white-space: pre-line;
   position: relative;
   margin-top: 32px;
   z-index: 1;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .cover-number {
@@ -1708,10 +1702,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .article-card h3 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 29px;
   line-height: 1.16;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .article-card h3 a:hover {
@@ -2012,11 +2006,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .contact-aside h3 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 45px;
   line-height: 1.1;
   margin: 24px 0;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .contact-aside>p {
@@ -2138,7 +2132,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   border: 1px solid var(--line);
   display: grid;
   place-items: center;
-  border-radius: 4px;
+  border-radius: var(--radius-pill);
   background: var(--surface);
   color: var(--ink);
   transition: background .2s;
@@ -2162,7 +2156,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   display: flex;
   align-items: center;
   gap: 24px;
-  border-radius: 4px;
+  border-radius: var(--radius-card);
 }
 
 .consent-banner strong {
@@ -2192,7 +2186,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   border: 1px solid var(--line);
   padding: 8px 8px;
   min-height: 44px;
-  border-radius: 4px;
+  border-radius: var(--radius-pill);
   border-color: var(--ink);
 }
 
@@ -2365,10 +2359,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .service-hub-card h3 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 31px;
   margin: 32px 0 16px;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .service-hub-card p {
@@ -2559,11 +2553,11 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
   border-left: 2px solid var(--accent);
   padding: 24px 32px;
   background: var(--surface);
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 32px;
   line-height: 1.3;
   margin: 32px 0;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .related-links {
@@ -2607,7 +2601,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 .system-mock, .design-mock {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 5px;
+  border-radius: var(--radius-input);
   overflow: hidden;
 }
 
@@ -2740,7 +2734,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 
 .design-mock-body>strong {
   display: block;
-  font-family: var(--font-display);
+  font-family: var(--font-body), sans-serif;
   font-size: 52px;
   font-weight: 600;
   line-height: 1.1;
@@ -2923,12 +2917,12 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .prose h2 {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 38px;
   line-height: 1.15;
   margin: 56px 0 24px;
   scroll-margin-top: 110px;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .prose h3 {
@@ -3091,9 +3085,9 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 
 .timezone-item strong {
   display: block;
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 38px;
-  font-weight: 600;
+  font-weight: 400;
   margin: 16px 0;
 }
 
@@ -3150,10 +3144,10 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 }
 
 .detailed-step>span {
-  font-family: var(--font-display);
+  font-family: var(--font-display), serif;
   font-size: 43px;
   color: var(--ink);
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .detailed-step h3 {
@@ -4913,7 +4907,7 @@ input:focus-visible, select:focus-visible, textarea:focus-visible {
 
 .header-inner>a, .mobile-dialog-head>a {display:inline-flex;align-items:center;min-height:44px}
 
-.wordmark {font-family:var(--font-display),sans-serif;font-size:32px;letter-spacing:-1.5px;line-height:1;font-weight:600;display:inline-flex;align-items:baseline;gap:8px}
+.wordmark {font-family:var(--font-body), sans-serif;font-size:32px;letter-spacing:-1.5px;line-height:1;font-weight:600;display:inline-flex;align-items:baseline;gap:8px}
 
 .wordmark>span {height:5px;width:5px;background:var(--accent);display:inline-block}
 
@@ -4971,7 +4965,7 @@ body:has(.mobile-dialog[open]) {overflow:hidden}
 
 .mobile-dialog-head button {padding:8px;min-width:44px;min-height:44px;display:grid;place-items:center}
 
-.mobile-dialog nav>a, .mobile-dialog nav>details>summary {display:flex;justify-content:space-between;align-items:center;font-family:var(--font-display),sans-serif;font-size:28px;border-bottom:1px solid var(--line);padding:16px 0;list-style:none;font-weight:600;cursor:pointer}
+.mobile-dialog nav>a, .mobile-dialog nav>details>summary {display:flex;justify-content:space-between;align-items:center;font-family:var(--font-display), serif;font-size:28px;border-bottom:1px solid var(--line);padding:16px 0;list-style:none;font-weight:400;cursor:pointer}
 
 .mobile-dialog summary::-webkit-details-marker {display:none}
 
@@ -5091,6 +5085,6 @@ p {
 
 .dashboard, .system-mock, .design-mock {
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: var(--radius-card);
 }
 
