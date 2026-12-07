@@ -167,7 +167,7 @@ window.STUDIO = {
       "type": "Cafes",
       "area": 920,
       "year": 2024,
-      "story": "Coffee first. Then a seat you want to stay in. We used flexible tables, warm task lighting and a tucked-away service route to keep this neighbourhood café flowing.",
+      "story": "The kitchen was short on prep space and the counter took three redraws. We moved its corner 300 mm, traded the display shelf for a wider pass and kept the queue out of the server route. It seats 28. At lunch it still gets loud.",
       "image": "assets/images/photo-1554118811-1e0d58224f24-1600.jpg",
       "images": [
         {
@@ -255,7 +255,7 @@ window.STUDIO = {
       "type": "Apartments",
       "area": 480,
       "year": 2024,
-      "story": "A fold-away desk, a raised sleeping nook and wall-to-wall storage give this studio apartment three distinct zones without adding walls.",
+      "story": "At 480 sq ft the bed could not block the balcony door. We raised it 300 mm and put drawers on the aisle side only. The landlord allowed no drilling, so the shelves sit on a freestanding frame.",
       "image": "assets/images/photo-1524758631624-e2822e304c36-1600.jpg",
       "images": [
         {
