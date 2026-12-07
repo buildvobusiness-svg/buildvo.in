@@ -60,12 +60,12 @@ window.STUDIO = {
     "before": "Before concept",
     "after": "After concept",
     "compare": "Slide to explore a layout concept",
-    "scroll": "Scroll to discover",
+    "scroll": "Scroll through the work",
     "back": "Back to projects"
   },
   "process": [
     {
-      "title": "Listen & discover",
+      "title": "Listen and measure",
       "text": "A conversation about your routines, your wishlist and the budget. We measure the space and agree on a clear brief."
     },
     {
@@ -118,12 +118,12 @@ window.STUDIO = {
   ],
   "projects": [
     {
-      "title": "The Slow Living Home",
+      "title": "Arera Colony 3BHK",
       "location": "Arera Colony, Bhopal",
       "type": "3BHK residence",
-      "area": 1850,
+      "area": 1450,
       "year": 2025,
-      "story": "A busy family wanted a softer landing at the end of each day. Limewashed walls, an oak dining table and hidden storage leave the afternoon light room to travel.",
+      "story": "Five people crossed a dead corridor all day. We used its length for a full-height storage wall in teak veneer, shallow shelves for daily things and closed cupboards above. The passage now earns its floor area.",
       "image": "assets/images/photo-1600210492486-724fe5c67fb0-1600.jpg",
       "images": [
         {
@@ -162,12 +162,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "Courtyard & Calm",
+      "title": "Kolar Road villa",
       "location": "Kolar Road, Bhopal",
       "type": "Family villa",
       "area": 3200,
       "year": 2024,
-      "story": "A planted courtyard anchors this family villa. We paired local stone with cane screens to let the rooms breathe without losing their privacy.",
+      "story": "A 3,200 sq ft villa with a double-height living room and hard afternoon glare. We fitted timber screens outside the glass and kept the seating away from the hottest wall. The room stays bright without asking everyone to close the curtains at three.",
       "image": "assets/images/photo-1600607687920-4e2a09cf159d-1600.jpg",
       "images": [
         {
@@ -206,12 +206,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "A Little More Light",
+      "title": "Shahpura studio flat",
       "location": "Shahpura, Bhopal",
       "type": "Studio apartment",
-      "area": 620,
+      "area": 520,
       "year": 2025,
-      "story": "One compact room, many small rituals. A sliding oak divider separates sleep from work, while a window bench brings storage and a place for morning tea.",
+      "story": "At 520 sq ft, a fixed dining table would have taken the only clear route through the flat. A fold-down table cost less than custom millwork and seats two. We put the saved money into proper kitchen drawers.",
       "image": "assets/images/photo-1616486029423-aaa4789e8c9a-1600.jpg",
       "images": [
         {
@@ -250,12 +250,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "The Connected House",
+      "title": "Bawadiya Kalan duplex",
       "location": "Bawadiya Kalan, Bhopal",
       "type": "Duplex residence",
       "area": 2600,
       "year": 2024,
-      "story": "Two floors, one easy rhythm. An open stair links generous shared rooms below with quiet, linen-lined bedrooms above.",
+      "story": "The original staircase pinched the landing and blocked light from the hall. We changed the railing to open steel and oak, then kept the treads in Kota stone so the daily traffic would not mark them up.",
       "image": "assets/images/photo-1600566753086-00f18fb6b3ea-1600.jpg",
       "images": [
         {
@@ -294,12 +294,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "An Earthy Retreat",
+      "title": "Pooja room, Arera Colony",
       "location": "Gulmohar Colony, Bhopal",
-      "type": "Weekend home",
+      "type": "Single-room commission",
       "area": 2100,
       "year": 2025,
-      "story": "Terracotta floors and textured plaster make a familiar connection to the garden. Furniture is kept low so every seat has a view of green.",
+      "story": "A small commission for a pooja room: a teak shelf, warm LED strip and a Kota stone plinth. The existing niche stayed; the brass bell did too.",
       "image": "assets/images/photo-1600607687939-ce8a6c25118c-1600.jpg",
       "images": [
         {
@@ -338,12 +338,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "Room to Breathe",
+      "title": "Five-week kitchen, Trilanga",
       "location": "Hoshangabad Road, Bhopal",
-      "type": "2BHK apartment",
+      "type": "Kitchen renovation",
       "area": 1250,
       "year": 2024,
-      "story": "A reworked kitchen and built-in dining bench turn an awkward plan into a generous home for two. Soft greens pick up the trees outside.",
+      "story": "The family needed the kitchen back before school reopened. We finished the renovation in five weeks. The tile delivery slipped, so the carpenter returned twice and the temporary sink stayed longer than planned.",
       "image": "assets/images/photo-1615874694520-474822394e73-1600.jpg",
       "images": [
         {
@@ -390,12 +390,12 @@ window.STUDIO = {
   "city": "Bhopal",
   "tagline": "Less noise.\nMore belonging.",
   "eyebrow": "Thoughtful homes. Rooted in you.",
-  "heroText": "Spaces that slow you down. Natural materials, considered details, and room for life to unfold.",
+  "heroText": "Homes for five people, monsoon damp, and the things nobody wants to dust twice.",
   "projectTitle": "Homes with a quiet soul.",
   "aboutTitle": "A home should feel\nlike an exhale.",
-  "founder": "Aditi Sharma",
+  "founder": "Ananya Joshi",
   "role": "Founder & Principal Designer",
-  "about": "Sutra is a boutique residential studio in Bhopal. We start with how you live: the light you wake up to, the chair you always choose, the people around your table. Then we work with local makers to bring warmth and purpose to every square foot.",
+  "about": "Ananya studied at SPA Bhopal and has spent 11 years planning homes for families. In a three-generation house, the storage has to work before the photograph does. So does the mop after July.",
   "founderQuote": "“The most beautiful detail is the one that makes your day a little easier.”",
   "address": "Arera Colony, Bhopal, Madhya Pradesh",
   "colors": {
@@ -465,7 +465,7 @@ window.STUDIO = {
     ],
     "footerTitle": "Every home begins\nwith a conversation.",
     "serviceHeading": "Considered from\nthe very beginning.",
-    "demoNote": "A concept portfolio by Buildvo. Studios, projects and client stories are illustrative; photography is used for visual direction.",
+    "demoNote": "Concept website by Buildvo. Studio, projects, people and quotes are fictional. Photography is illustrative, not project documentation.",
     "formTitle": "Tell us about your space.",
     "formIntro": "Build a short project brief. In this demo, you can save it to your device and download a copy.",
     "demoButton": "Create your project brief"

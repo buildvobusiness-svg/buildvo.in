@@ -60,12 +60,12 @@ window.STUDIO = {
     "before": "Before concept",
     "after": "After concept",
     "compare": "Slide to explore a layout concept",
-    "scroll": "Scroll to discover",
+    "scroll": "Scroll through the work",
     "back": "Back to projects"
   },
   "process": [
     {
-      "title": "Listen & discover",
+      "title": "Listen and measure",
       "text": "A conversation about your routines, your wishlist and the budget. We measure the space and agree on a clear brief."
     },
     {
@@ -118,12 +118,12 @@ window.STUDIO = {
   ],
   "projects": [
     {
-      "title": "The Sunny Side",
+      "title": "Koregaon Park rented 2BHK",
       "location": "Koregaon Park, Pune",
       "type": "Apartments",
-      "area": 980,
+      "area": 860,
       "year": 2025,
-      "story": "A 2BHK that trades bulky furniture for clever built-ins. A terracotta accent, pale timber and a sociable kitchen make a modest footprint feel generous.",
+      "story": "No drilling, said the landlord. We used freestanding wardrobes, a tension-fit curtain track and plug-in wall lights. Total spend: INR 4.2 lakh over six weeks, including the sofa. The loose rug still slips; next time we would budget for a proper underlay.",
       "image": "assets/images/photo-1616486338812-3dadae4b4ace-1600.jpg",
       "images": [
         {
@@ -162,10 +162,10 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "A Daily Ritual",
+      "title": "Baner cafe, 28 seats",
       "location": "Baner, Pune",
       "type": "Cafes",
-      "area": 1100,
+      "area": 920,
       "year": 2024,
       "story": "Coffee first. Then a seat you want to stay in. We used flexible tables, warm task lighting and a tucked-away service route to keep this neighbourhood café flowing.",
       "image": "assets/images/photo-1554118811-1e0d58224f24-1600.jpg",
@@ -206,12 +206,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "Work, with Breathing Room",
+      "title": "Hinjewadi coworking floor",
       "location": "Hinjewadi, Pune",
       "type": "Offices",
       "area": 2400,
       "year": 2025,
-      "story": "Team space, focus space and a proper spot for lunch. Modular desks and planted dividers allow a growing team to change the plan without starting again.",
+      "story": "Desk density was fixed by the lease, so we put acoustic felt on the meeting-room wall and added two phone booths instead of squeezing in another row. The lunch table doubles as overflow work space. It is not elegant at 1 pm, but it works.",
       "image": "assets/images/photo-1497366754035-f200968a6e72-1600.jpg",
       "images": [
         {
@@ -250,7 +250,7 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "Small but Mighty",
+      "title": "Kothrud studio, 480 sq ft",
       "location": "Kothrud, Pune",
       "type": "Apartments",
       "area": 480,
@@ -294,12 +294,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "Room to Grow",
+      "title": "Aundh kids room, 10 × 11 ft",
       "location": "Aundh, Pune",
       "type": "Apartments",
       "area": 180,
       "year": 2025,
-      "story": "A room that grows with its occupant. Adjustable shelves, washable finishes and a bold colour block leave plenty of room for new interests.",
+      "story": "The child asked for a climbing wall. The 10 × 11 ft room needed a clear route to the cupboard first. We kept one wall free for play, used washable paint, and put the climbing holds on a removable board fixed to the bed frame.",
       "image": "assets/images/photo-1615874959474-d609969a20ed-1600.jpg",
       "images": [
         {
@@ -338,12 +338,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "The Green Escape",
-      "location": "Viman Nagar, Pune",
+      "title": "Balcony garden, Baner",
+      "location": "Baner, Pune",
       "type": "Apartments",
       "area": 120,
       "year": 2024,
-      "story": "An overlooked balcony becomes a pocket garden. Weather-friendly seating, vertical planters and softer evening light make it an everyday escape.",
+      "story": "The first monsoon flooded the neighbour below. We raised the planters, added a drain tray and left the floor outlet visible for cleaning. Ferns survived; the basil did not. We now recommend a tougher herb.",
       "image": "assets/images/photo-1416879595882-3373a0480b5b-1600.jpg",
       "images": [
         {
@@ -390,17 +390,17 @@ window.STUDIO = {
   "city": "Pune",
   "tagline": "Small spaces.\nBig personality.",
   "eyebrow": "Good spaces. Better everyday.",
-  "heroText": "A fresh perspective for homes, cafés and workdays. Designed around real life. And yes, your budget.",
+  "heroText": "Rented flats, small cafes, and the landlord who said no drilling.",
   "projectTitle": "Good things happen here.",
   "aboutTitle": "Serious about design.\nEasy to work with.",
-  "founder": "Mira Deshpande",
+  "founder": "Riya Kulkarni",
   "role": "Founder & Design Lead",
   "about": "We’re a small Pune studio with a soft spot for awkward corners and big ideas. We make apartments work harder, cafés feel like regular haunts, and offices feel a little less like offices. Expect straight answers, clear budgets and a very well-organised sample box.",
   "founderQuote": "“A small footprint is just an invitation to think a little bigger.”",
   "address": "Koregaon Park, Pune, Maharashtra",
   "colors": {
-    "bg": "#FFFFFF",
-    "surface": "#F2F2F0",
+    "bg": "#F4F0E6",
+    "surface": "#E5EBDD",
     "accent": "#E2693B",
     "ink": "#1B1B1B",
     "muted": "#5B5E56",
@@ -466,7 +466,7 @@ window.STUDIO = {
     ],
     "footerTitle": "Your place.\nYour personality.",
     "serviceHeading": "Big ideas.\nProperly thought through.",
-    "demoNote": "A concept portfolio by Buildvo. Studios, projects and client stories are illustrative; photography is used for visual direction.",
+    "demoNote": "Concept website by Buildvo. Studio, projects, people and quotes are fictional. Photography is illustrative, not project documentation.",
     "formTitle": "Tell us about your space.",
     "formIntro": "Build a short project brief. In this demo, you can save it to your device and download a copy.",
     "demoButton": "Create your project brief"

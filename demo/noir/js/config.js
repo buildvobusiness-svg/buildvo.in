@@ -60,12 +60,12 @@ window.STUDIO = {
     "before": "Before concept",
     "after": "After concept",
     "compare": "Slide to explore a layout concept",
-    "scroll": "Scroll to discover",
+    "scroll": "Scroll through the work",
     "back": "Back to projects"
   },
   "process": [
     {
-      "title": "Listen & discover",
+      "title": "Listen and measure",
       "text": "A conversation about your routines, your wishlist and the budget. We measure the space and agree on a clear brief."
     },
     {
@@ -118,12 +118,12 @@ window.STUDIO = {
   ],
   "projects": [
     {
-      "title": "Above the City",
+      "title": "Dharampeth penthouse",
       "location": "Dharampeth, Nagpur",
       "type": "Private penthouse",
-      "area": 4200,
+      "area": 4100,
       "year": 2025,
-      "story": "A penthouse designed around its evening skyline. Smoked oak joinery, sculptural lighting and a bespoke stone bar create a measured sequence from arrival to retreat.",
+      "story": "A 14 ft west-facing glass wall made the penthouse uncomfortable by late afternoon. We added an external bronze screen and motorised linen sheers, then moved the reading seats out of the sun path. The view stayed; the heat load did not run the room.",
       "image": "assets/images/photo-1600210491892-03d54c0aaf87-1600.jpg",
       "images": [
         {
@@ -162,12 +162,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "The Arrival",
+      "title": "Ramdaspeth hotel lobby",
       "location": "Ramdaspeth, Nagpur",
       "type": "Boutique hotel lobby",
       "area": 3600,
       "year": 2024,
-      "story": "The first impression is deliberately quiet. A monolithic reception desk and layered lighting lead guests from the street into an intimate lounge.",
+      "story": "Guests arrive from 6 am, before the lobby has much daylight. We kept the desk lighting warm at 2700 K and added a low-glare route to the lifts, so the night shift could hand over without switching on the whole ceiling.",
       "image": "assets/images/photo-1600607687644-c7171b42498f-1600.jpg",
       "images": [
         {
@@ -206,12 +206,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "The Estate at Dusk",
+      "title": "Wardha Road restaurant",
       "location": "Wardha Road, Nagpur",
-      "type": "Country estate",
-      "area": 6800,
+      "type": "38-seat restaurant",
+      "area": 1900,
       "year": 2025,
-      "story": "Deep verandas frame a landscape that changes through the day. Natural stone and custom timber furniture ground the expansive rooms.",
+      "story": "The kitchen pass and dining room shared a narrow service route. We moved the counter 450 mm and used perforated acoustic panels above the banquettes. Fit-out allowance: INR 38 lakh, excluding kitchen equipment. The team can run plates without crossing the queue.",
       "image": "assets/images/photo-1600210491369-e753d80a41f3-1600.jpg",
       "images": [
         {
@@ -250,12 +250,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "A Study in Contrast",
+      "title": "Civil Lines villa",
       "location": "Civil Lines, Nagpur",
       "type": "Luxury villa",
       "area": 5400,
       "year": 2024,
-      "story": "Dark joinery meets pale marble in a villa organised around art and entertaining. Lighting scenes let each room move from family life to a formal evening.",
+      "story": "The clients wanted a brass-and-walnut stair, but the local fabricator needed a full-size mock-up before bending the balustrade. We allowed nine weeks for fabrication and installed the timber handrail after the stone treads were set.",
       "image": "assets/images/photo-1600566753190-17f0baa2a6c3-1600.jpg",
       "images": [
         {
@@ -294,12 +294,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "The Last Course",
+      "title": "One dining table, Nagpur",
       "location": "Sadar, Nagpur",
-      "type": "Fine dining restaurant",
+      "type": "Furniture commission",
       "area": 2800,
       "year": 2025,
-      "story": "A restaurant with the intimacy of a private dining room. Upholstered booths, warm pools of light and an acoustically considered ceiling keep conversation at the centre.",
+      "story": "A 2.8 m dining table in smoked oak, built in two sections so it could clear the stair. The joint sits under the centre runner. You only notice it when you move house.",
       "image": "assets/images/photo-1517248135467-4c7edcad34c4-1600.jpg",
       "images": [
         {
@@ -338,12 +338,12 @@ window.STUDIO = {
       ]
     },
     {
-      "title": "The Executive Collection",
+      "title": "MIHAN cabin suite",
       "location": "MIHAN, Nagpur",
       "type": "Corporate cabin suite",
       "area": 2200,
       "year": 2024,
-      "story": "Executive workspaces with hospitality-level comfort. Integrated technology, tailored storage and generous meeting areas make the working day feel considered.",
+      "story": "The first acoustic door spec failed the site test. We changed the seals and adjusted the frame, which pushed the handover by four days. The meeting rooms now close properly; the schedule note stays in the file.",
       "image": "assets/images/photo-1497366811353-6870744d04b2-1600.jpg",
       "images": [
         {
@@ -389,17 +389,17 @@ window.STUDIO = {
   "wordmark": "DESIGN ATELIER",
   "city": "Nagpur",
   "tagline": "An uncommon\npoint of view.",
-  "eyebrow": "Bespoke interiors · Nagpur",
-  "heroText": "Exceptional residences. Distinctive destinations. Interiors composed with precision, presence and restraint.",
+  "eyebrow": "Interiors · Nagpur",
+  "heroText": "Nagpur homes need shade, heat control and materials that can take a hot afternoon.",
   "projectTitle": "The signature collection.",
   "aboutTitle": "Presence, in\nevery detail.",
-  "founder": "Kabir Mehra",
-  "role": "Founder & Creative Director",
-  "about": "Noir & Oak is a residential and hospitality atelier based in Nagpur. Our work brings architectural clarity to rich materials: honed stone, smoked oak, aged brass. From bespoke furniture to the final lighting scene, one studio takes responsibility for the complete experience.",
+  "founder": "Karan Deshmukh and Meera Raut",
+  "role": "Partners · interiors, lighting and furniture",
+  "about": "Karan plans interiors; Meera works on lighting and furniture. In Nagpur, west sun is a design condition, not a mood. We use screens, deep reveals and materials that can age without weekly polishing.",
   "founderQuote": "“Luxury is the confidence to make fewer, better decisions.”",
   "address": "Civil Lines, Nagpur, Maharashtra",
   "colors": {
-    "bg": "#0D0D0D",
+    "bg": "#101713",
     "surface": "#1A1A1A",
     "accent": "#C6A15B",
     "ink": "#EDE6D8",
@@ -466,7 +466,7 @@ window.STUDIO = {
     ],
     "footerTitle": "An exceptional space.\nAn individual conversation.",
     "serviceHeading": "From concept\nto completion.",
-    "demoNote": "A concept portfolio by Buildvo. Studios, projects and client stories are illustrative; photography is used for visual direction.",
+    "demoNote": "Concept website by Buildvo. Studio, projects, people and quotes are fictional. Photography is illustrative, not project documentation.",
     "formTitle": "Tell us about your space.",
     "formIntro": "Build a short project brief. In this demo, you can save it to your device and download a copy.",
     "demoButton": "Create your project brief"

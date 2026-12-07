@@ -5,10 +5,10 @@ window.BUILDVO = {
   "email": "hello@example.com",
   "instagram": "",
   "hero": {
-    "eyebrow": "A WEB STUDIO FOR THE SPACES YOU CREATE",
-    "title": "Beautiful spaces.",
-    "emphasis": "Meet beautiful websites.",
-    "description": "You design spaces people fall in love with. We build the website that makes them fall in love with your work.",
+    "eyebrow": "WE BUILD SITES FOR SMALL DESIGN STUDIOS",
+    "title": "Independent studios.",
+    "emphasis": "Clear work, well shown.",
+    "description": "You send the work, the details and the files. We turn them into a site that is easy to browse and easy to contact you through.",
     "note": "For interior designers, architects & independent studios."
   },
   "images": {
