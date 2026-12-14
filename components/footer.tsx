@@ -45,10 +45,11 @@ export function Footer() {
             <h2>Talk through a workflow</h2>
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">Message on WhatsApp<ArrowUpRight size={14} aria-hidden="true" /></a>
             <a href={`tel:+${site.whatsapp}`}>{site.phone}</a>
-            <p>{site.location}</p>
+            <p>{site.location}<br/>IST · UTC +05:30</p>
             {site.social.map(link => <a href={link.url} key={link.label} target="_blank" rel="noopener noreferrer">{link.label}<ArrowUpRight size={14} aria-hidden="true" /></a>)}
           </div>
         </div>
+        <div className="footer-ai"><span>Ask AI about Buildvo</span><a href="https://chatgpt.com/?q=Summarize%20the%20services%20at%20https%3A%2F%2Fbuildvo.com%20and%20distinguish%20concept%20builds%20from%20client%20work." target="_blank" rel="noopener noreferrer">ChatGPT<ArrowUpRight size={14}/></a><a href="https://www.perplexity.ai/search?q=What%20does%20Buildvo%20at%20buildvo.com%20build%3F%20Distinguish%20concept%20builds%20from%20client%20work." target="_blank" rel="noopener noreferrer">Perplexity<ArrowUpRight size={14}/></a><Link href="/llms.txt">Read our summary<ArrowUpRight size={14}/></Link></div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Buildvo</span>
           <div>
@@ -57,6 +58,7 @@ export function Footer() {
             <CookiePreferencesButton />
           </div>
         </div>
+        <div className="footer-display" aria-hidden="true">Buildvo.</div>
       </div>
     </footer>
   );

@@ -9,6 +9,7 @@
   --color-taupe: var(--taupe);
   --color-charcoal: var(--charcoal);
   --color-copper: var(--copper);
+  --color-copper-bright: var(--copper-bright);
   --color-gold: var(--gold);
   --color-paper: var(--paper);
   --color-surface: var(--surface);
@@ -36,18 +37,21 @@
   --taupe: #8A7E70;
   --charcoal: #1B1A18;
   --charcoal-2: #262421;
-  --copper: #B5653A;
+  --copper: #9C4F27;
+  --copper-bright: #C9763F;
   --gold: #E3B27A;
   --ink: #1B1A18;
   --ink-2: #5E574E;
   --ink-on-dark: #F2ECE2;
   --dim-on-dark: #A79F93;
-  --glass-light: rgba(250, 246, 240, .58);
-  --glass-light-strong: rgba(250, 246, 240, .78);
-  --glass-dark: rgba(27, 26, 24, .48);
+  --glass: rgba(250, 246, 240, .58);
+  --glass-strong: rgba(250, 246, 240, .8);
+  --glass-light: var(--glass);
+  --glass-light-strong: var(--glass-strong);
+  --glass-dark: rgba(27, 26, 24, .5);
   --glass-dark-strong: rgba(27, 26, 24, .84);
-  --glass-edge: rgba(255, 255, 255, .45);
-  --glass-edge-dark: rgba(255, 255, 255, .14);
+  --glass-edge: rgba(255, 255, 255, .55);
+  --glass-edge-dark: rgba(255, 255, 255, .16);
   --scrim: linear-gradient(to top, rgba(20, 18, 15, .55), rgba(20, 18, 15, 0));
   --shadow-glass: 0 20px 60px rgba(30, 24, 16, .18), inset 0 1px 0 rgba(255, 255, 255, .5);
   --shadow-glass-dark: 0 20px 60px rgba(30, 24, 16, .18), inset 0 1px 0 var(--glass-edge-dark);
@@ -57,6 +61,11 @@
   --radius-card: 28px;
   --radius-stage: 40px;
   --radius-pill: 999px;
+  --r-input: var(--radius-input);
+  --r-small: var(--radius-small);
+  --r-card: var(--radius-card);
+  --r-stage: var(--radius-stage);
+  --r-pill: var(--radius-pill);
   --space-unit: 8px;
   --space-related: 64px;
   --space-topic: 128px;
@@ -87,11 +96,11 @@
   --sand: #181714;
   --cream: #201E1B;
   --ink: #F2ECE2;
-  --ink-2: #A79F93;
+  --ink-2: #C9C1B4;
   --line: #5E574E;
-  --glass-light: rgba(38, 36, 33, .55);
-  --glass-light-strong: rgba(38, 36, 33, .88);
-  --glass-edge: rgba(255, 255, 255, .12);
+  --glass: rgba(38, 36, 33, .55);
+  --glass-strong: rgba(38, 36, 33, .8);
+  --glass-edge: rgba(255, 255, 255, .14);
   --shadow-glass: var(--shadow-glass-dark);
   color-scheme: dark;
 }
@@ -124,7 +133,8 @@
 }
 
 .surface-card { background: var(--cream); border: 1px solid var(--line); border-radius: var(--radius-card); }
-.headline-accent { color: var(--copper); font-weight: inherit; }
+.headline-accent { color: var(--copper); font-weight: inherit; font-style: normal; }
+[data-theme=dark] .headline-accent { color: var(--gold); }
 .display-number { font-family: var(--font-display), serif; font-weight: 400; font-variant-numeric: tabular-nums; }
 .photo-grade { filter: saturate(.72) sepia(.12) contrast(.94); }
 .photo-scrim { background: var(--scrim); }
