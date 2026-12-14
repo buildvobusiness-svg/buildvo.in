@@ -4,7 +4,7 @@ const config: NextConfig = {
   output: process.env.BUILDVO_STATIC_PREVIEW === 'true' ? 'export' : undefined,
   poweredByHeader: false,
   trailingSlash: false,
-  images: { formats: ['image/avif', 'image/webp'] },
+  images: { formats: ['image/avif', 'image/webp'], unoptimized: process.env.BUILDVO_STATIC_PREVIEW === 'true' },
   async redirects() {
     return [{ source: '/:path*', has: [{ type: 'host', value: 'www.buildvo.com' }], destination: 'https://buildvo.com/:path*', statusCode: 301 }];
   },

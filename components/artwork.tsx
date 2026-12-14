@@ -1,9 +1,12 @@
-import { Building2, UtensilsCrossed, HardHat, GraduationCap, Truck, HeartPulse, Store, Sparkles } from 'lucide-react';
-const icons = { building: Building2, restaurant: UtensilsCrossed, construction: HardHat, education: GraduationCap, logistics: Truck, healthcare: HeartPulse, retail: Store };
+import { Sparkles } from 'lucide-react';
+import { StudioImage, industryScene } from './studio-image';
 
-export function IndustryArt({ kind, name }: { kind: string; name: string }) {
-  const Icon = icons[kind as keyof typeof icons] || Building2;
-  return <div className={`industry-art art-${kind}`} role="img" aria-label={`Architectural line illustration for ${name}`}><svg viewBox="0 0 360 230" fill="none" aria-hidden="true"><g stroke="currentColor" strokeWidth=".7"><path d="M0 207H360M0 185H360M40 230L168 93M100 230L181 93M180 230V93M260 230L194 93M330 230L207 93" opacity=".2" />{kind === 'building' || kind === 'construction' ? <><path d="M88 193V64L185 22L280 62V193M185 22V193M88 64L185 106L280 62M88 100L185 142L280 98M88 139L185 181L280 137"/><path d="M111 54V203M136 43V211M161 32V220M209 32V220M233 43V211M256 53V202" opacity=".6"/></> : kind === 'restaurant' || kind === 'retail' ? <><path d="M75 192V78Q75 38 115 38H245Q285 38 285 78V192M90 192V84Q90 53 120 53H240Q270 53 270 84V192M117 55V191M180 53V191M243 55V191M90 117H270M110 154H250M130 154V194M229 154V194"/><path d="M50 192H310M159 106H201L194 90H166Z"/><path d="M180 53V90"/></> : kind === 'logistics' ? <><path d="M50 112L164 60L302 116L188 172ZM50 112V162L188 217L302 161V116M188 172V217M164 60V111"/>{[0,1,2,3,4,5].map(i=><path key={i} d={`M${65+i*21} ${119+i*8.5}v42M${204+i*16} ${164-i*7.8}v41`}/>)}</> : <><path d="M66 190V60H294V190M86 190V80H274V190M106 190V100H254V190M126 190V120H234V190M146 190V140H214V190M66 60L146 140M294 60L214 140M66 190L146 172M294 190L214 172"/><path d="M163 140V172H197V140"/></>}</g></svg><Icon className="industry-art-icon" size={18} strokeWidth={1.5} aria-hidden="true"/><span className="art-coordinate" aria-hidden="true">BV / FIELD STUDY</span></div>;
+const industrySlugs: Record<string, string> = {
+  building: 'real-estate', restaurant: 'restaurants-hospitality', construction: 'construction',
+  education: 'education', logistics: 'logistics', healthcare: 'healthcare-clinics', retail: 'ecommerce-retail',
+};
+export function IndustryArt({ kind, name, priority = false }: { kind: string; name: string; priority?: boolean }) {
+  return <div className="industry-art industry-photo" aria-label={name}><StudioImage scene={industryScene(industrySlugs[kind])} priority={priority} sizes={priority ? '(max-width: 767px) 100vw, 50vw' : '(max-width: 767px) 50vw, 33vw'} /></div>;
 }
 export function WorkflowArt({ compact = false }: { compact?: boolean }) {
   return <div className={`workflow-art ${compact ? 'is-compact' : ''}`} role="img" aria-label="A connected workflow from CRM data through AI assistance to human review"><div className="workflow-node"><span className="node-symbol">↗</span><span>YOUR CRM<small>Records & activity</small></span></div><div className="connector"><span /></div><div className="workflow-node active"><span className="node-symbol"><Sparkles size={21} strokeWidth={1.5}/></span><span>INTELLIGENCE<small>Understand · assist</small></span></div><div className="connector"><span /></div><div className="workflow-node"><span className="node-symbol">✓</span><span>YOUR TEAM<small>Review & decide</small></span></div><div className="workflow-footnote">Your data. Your workflow. A human in control.</div></div>;

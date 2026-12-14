@@ -1,6 +1,6 @@
 # Buildvo
 
-The active redesign is **Golden Hour**, currently at its requested foundations approval checkpoint. Review it locally at `/design-preview`; see [REDESIGN_PROGRESS.md](./REDESIGN_PROGRESS.md) and [GOLDEN_HOUR_AUDIT.md](./GOLDEN_HOUR_AUDIT.md). The photographic page layouts and new brand assets follow later approval stages.
+The active design keeps the **Golden Hour** palette and typography, with 48 additional content-specific illustrations, a shorter homepage, visual service cards, illustrated inner pages, and expandable capability details. All 15 services have dedicated artwork; the homepage has 19 distinct images. The 18 October visual refresh is implemented locally; publication is pending approval for access to the existing private source repository. See [REDESIGN_PROGRESS.md](./REDESIGN_PROGRESS.md) and [ASSET_SOURCES.md](./ASSET_SOURCES.md).
 
 A Next.js App Router marketing website with 15 service pages, 7 industry pages, 3 clearly labeled concept studies, 6 MDX articles, company/process/careers/contact/legal pages, and a searchable true 404.
 
@@ -20,7 +20,7 @@ Production: `npm run build`, then `npm start`. The marketing pages are staticall
 
 ## What is ready
 
-- Light-default Golden Hour foundations with local Newsreader, Hanken Grotesk and JetBrains Mono, plus persistent dark mode. Existing page compositions are awaiting their staged redesign.
+- Light-default Golden Hour design with local Newsreader, Hanken Grotesk and JetBrains Mono, persistent dark mode, and original software, product-design, and automation imagery.
 - Responsive layouts, full-screen mobile navigation, keyboard-operable menus and CRM tabs, reduced-motion support, scroll reveals, and desktop Lenis scrolling.
 - Interactive pipeline/contacts/reports concept, search, reporting-period toggle, service hover previews, portfolio filters, article categories, FAQ disclosures, timezone clocks, 404 search, and downloadable planning documents.
 - Email and WhatsApp use the owner's supplied details. The WhatsApp number assumes India's +91 country code based on the supplied Indore location.

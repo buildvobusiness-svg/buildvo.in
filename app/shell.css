@@ -1,0 +1,32 @@
+body { position: relative; isolation: isolate; }
+.mist { position: fixed; z-index: -1; inset: -60px; background: var(--mist) url('/images/stone-mist-backdrop.webp') center / cover; filter: grayscale(1) blur(34px); opacity: .55; pointer-events: none; }
+body:not(:has([data-home-hero])) main { padding-top: 130px; }
+body:has(.foundation-preview) main { padding-top: 0; }
+.section { border-radius: var(--r-stage); margin: 24px 16px; background: var(--sand); }
+.section.container { width: calc(100% - 32px); padding-inline: 7%; }
+.section:not(.container) { padding-inline: 0; }
+.crm-feature-grid { grid-template-columns: minmax(0,1fr); gap: 50px; }
+.crm-feature-copy { max-width: 68ch; }
+.feature-demo { width: 100%; min-width: 0; }
+.footer { margin: 24px 16px 16px; border-radius: var(--r-stage); padding: 64px 0 0; overflow: hidden; position: relative; }
+.footer > .container { width: auto; margin: 0; padding-inline: max(7%, 32px); }
+.footer-ai { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; border-top: 1px solid var(--dim-on-dark); padding-block: 18px; font-size: 13px; }
+.footer-ai > span { margin-right: auto; }
+.footer-ai a { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
+.footer-display { font-family: var(--font-display), serif; font-weight: 350; line-height: .82; font-size: clamp(120px, 23vw, 440px); letter-spacing: -.06em; color: transparent; -webkit-text-stroke: 1px var(--dim-on-dark); margin: 65px 0 -25px; user-select: none; }
+.footer-bottom { padding-bottom: 8px; }
+.consent-banner { border-radius: var(--r-card); max-width: 540px; background: var(--cream); background-image: url('/images/stone-mist-backdrop.webp'); background-size: cover; background-blend-mode: soft-light; box-shadow: var(--shadow-glass); }
+.text-link { border-bottom: 2px solid var(--copper); text-underline-offset: 5px; }
+.text-link:hover { border-bottom-width: 3px; }
+@media (min-width: 1280px) { .section.container { padding-left: 150px; } }
+@media (max-width: 979px) { .footer { padding-bottom: 65px; } }
+@media (max-width: 767px) {
+  .section { margin: 18px 12px; border-radius: 28px; }
+  .section.container { width: calc(100% - 24px); padding-inline: 24px; }
+  .footer { margin: 18px 12px 12px; border-radius: 28px; padding-top: 38px; }
+  .footer > .container { padding-inline: 24px; }
+  .footer-ai { gap: 10px 20px; }
+  .footer-ai > span { width: 100%; }
+  .footer-display { margin-top: 35px; margin-bottom: -9px; font-size: 25vw; }
+  .consent-banner { left: 12px; width: calc(100% - 24px); bottom: 12px; }
+}

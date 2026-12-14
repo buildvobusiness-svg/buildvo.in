@@ -1,0 +1,95 @@
+.hero { position: relative; isolation: isolate; overflow: hidden; margin: 16px; border-radius: var(--r-stage); background: var(--sand); box-shadow: 0 20px 60px rgba(30,24,16,.14); }
+.scenePicture { position: absolute; inset: 0; z-index: -3; }
+.scene { object-fit: cover; object-position: center; animation: scene-zoom 24s ease-in-out infinite alternate; }
+.sceneShade { position: absolute; inset: 0; z-index: -2; background: rgba(247,243,236,.12); }
+.heroInner { padding: 142px 7% 25px 150px; }
+.heroMain { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; min-height: 470px; }
+.intro { max-width: 690px; position: relative; z-index: 2; }
+.eyebrow { display: flex; align-items: center; gap: 10px; font-family: var(--font-mono), monospace; font-size: 10px; letter-spacing: .1em; font-weight: 500; line-height: 1.6; }
+.eyebrow > span { width: 5px; height: 5px; background: var(--copper-bright); border-radius: var(--r-pill); flex-shrink: 0; }
+.intro h1 { font-size: clamp(66px, 6.5vw, 110px); font-weight: 350; line-height: .99; letter-spacing: -.04em; margin-top: 26px; white-space: nowrap; }
+.description { font-size: 17px; line-height: 1.6; max-width: 40ch; margin-top: 25px; padding: 12px 16px; margin-left: -16px; border-radius: var(--r-small); background: var(--glass-strong); color: var(--ink); }
+.heroActions { display: flex; align-items: center; gap: 22px; margin-top: 20px; flex-wrap: wrap; }
+.heroActions :global(.button) { font-size: 14px; gap: 20px; }
+.processLink { display: flex; align-items: center; gap: 11px; font-size: 14px; font-weight: 500; background: var(--glass-strong); padding: 6px 14px 6px 6px; border-radius: var(--r-pill); }
+.processLink > span { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--ink-2); border-radius: var(--r-pill); }
+.processLink:hover > span { background: var(--cream); }
+.location { font-family: var(--font-mono), monospace; font-size: 9px; letter-spacing: .08em; margin-top: 24px; display: inline-block; background: var(--glass-strong); padding: 6px 10px; border-radius: var(--r-pill); }
+.keywords { position: absolute; right: 32px; top: 138px; display: flex; flex-direction: column; gap: 3px; border-left: 1px solid var(--taupe); padding-left: 11px; font-family: var(--font-mono), monospace; font-size: 8px; letter-spacing: .05em; line-height: 1.8; background: var(--glass-strong); padding: 8px 12px; border-radius: var(--r-input); }
+.mockPosition { padding-top: 140px; padding-left: 18px; max-width: 420px; width: 100%; margin-left: auto; position: relative; z-index: 3; }
+.mockWrap { position: relative; }
+.crmCard { padding: 20px; }
+.crmHeader { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; font-weight: 600; }
+.crmHeader > span:first-child { display: flex; align-items: center; gap: 6px; }
+.crmHeader svg { width: 20px; height: 23px; }
+.demoTag { font-size: 9px; font-family: var(--font-mono), monospace; border: 1px solid var(--line); border-radius: var(--r-pill); padding: 4px 7px; white-space: nowrap; font-weight: 400; }
+.crmTitle { display: flex; justify-content: space-between; align-items: end; margin-top: 22px; gap: 10px; }
+.micro { font-family: var(--font-mono), monospace; font-size: 8px; letter-spacing: .08em; }
+.crmTitle h2 { font-size: 33px; font-weight: 400; line-height: 1.05; margin-top: 6px; white-space: nowrap; }
+.crmCount { font-family: var(--font-display), serif; font-size: 33px; line-height: 1; text-align: right; font-variant-numeric: tabular-nums; }
+.crmCount small { display: block; font-family: var(--font-body), sans-serif; font-size: 9px; margin-top: 5px; }
+.crmTabs { display: flex; padding: 4px; gap: 4px; background: var(--glass); border: 1px solid var(--glass-edge); border-radius: var(--r-pill); margin-top: 18px; }
+.crmTabs button { flex: 1; min-height: 44px; font-size: 11px; border-radius: var(--r-pill); }
+.crmTabs button[aria-selected=true] { background: var(--charcoal); color: var(--ink-on-dark); }
+.crmPanel { min-height: 130px; padding-top: 8px; }
+.crmRow { display: flex; align-items: center; gap: 9px; padding: 12px 10px; background: var(--glass-strong); border-radius: 16px; margin-top: 7px; min-height: 51px; }
+.crmRow strong { display: block; font-size: 11px; font-weight: 600; line-height: 1.4; }
+.crmRow small { display: block; font-size: 10px; line-height: 1.5; }
+.recordIcon { display: grid; place-items: center; flex-shrink: 0; width: 25px; height: 25px; border-radius: var(--r-pill); background: var(--sand); font-size: 12px; }
+.recordValue { font-family: var(--font-mono), monospace; font-size: 10px; white-space: nowrap; margin-left: auto; }
+.crmRow > svg { margin-left: auto; }
+.crmNext { display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--line); margin-top: 7px; padding-top: 13px; }
+.crmNext strong { display: block; font-size: 11px; font-weight: 600; }
+.crmNext small { display: block; font-size: 10px; }
+.crmNext > svg:last-child { margin-left: auto; }
+.crmNote { display: flex; align-items: center; gap: 5px; margin-top: 13px; font-size: 8px; }
+.crmNote > span:last-child { margin-left: auto; }
+.crmReport { position: relative; padding: 13px 10px; min-height: 120px; }
+.crmReport > span { font-size: 11px; display: block; }
+.crmReport strong { font-family: var(--font-display), serif; font-weight: 400; font-size: 35px; display: block; }
+.crmReport p { font-size: 10px; }
+.crmReport > div { display: flex; align-items: end; gap: 7px; position: absolute; bottom: 30px; right: 12px; height: 55px; }
+.crmReport i { width: 10px; height: 25%; background: var(--copper-bright); border-radius: 3px; }.crmReport i:nth-child(2) { height: 40%; }.crmReport i:nth-child(3) { height: 60%; }.crmReport i:nth-child(4) { height: 50%; }.crmReport i:nth-child(5) { height: 90%; }
+.callout { position: absolute; z-index: 2; display: flex; align-items: center; gap: 8px; font-family: var(--font-mono), monospace; font-size: 8px; letter-spacing: .06em; padding: 5px 7px; border-radius: var(--r-pill); background: var(--cream); box-shadow: 0 3px 12px rgba(30,24,16,.06); }
+.callout > span { display: block; width: 30px; height: 1px; background: var(--copper); position: relative; }
+.callout > span::after { content: ''; position: absolute; width: 4px; height: 4px; border-radius: var(--r-pill); background: var(--copper); right: -2px; top: -1.5px; }
+.calloutA { left: -42px; top: 126px; }.calloutB { right: -24px; bottom: 69px; }.calloutC { right: 16px; bottom: -13px; }.calloutC > span { width: 15px; }
+.bentoRow { display: grid; grid-template-columns: 1.35fr 1fr .82fr; gap: 16px; margin-top: 37px; }
+.featuredCard { display: flex; padding: 12px; gap: 17px; min-height: 210px; }
+.featureImage { width: 140px; min-width: 110px; flex-shrink: 0; position: relative; border-radius: var(--r-small); overflow: hidden; }
+.featureImage img { object-fit: cover; transition: scale .8s; }.featuredCard:hover img { scale: 1.06; }
+.featureImage > span { position: absolute; left: 9px; right: 9px; bottom: 10px; border-radius: var(--r-pill); background: var(--glass-dark-strong); color: var(--ink-on-dark); font-size: 9px; text-align: center; padding: 6px; }
+.featureBody { display: flex; flex-direction: column; padding: 8px 5px 0 0; min-width: 0; flex: 1; }
+.cardOverline { display: flex; align-items: center; justify-content: space-between; font-family: var(--font-mono), monospace; font-size: 8px; letter-spacing: .08em; gap: 10px; }
+.cardOverline > span:last-child { white-space: nowrap; }
+.featureBody h2 { font-family: var(--font-body), sans-serif; font-weight: 500; font-size: 18px; line-height: 1.25; letter-spacing: -.02em; margin-top: 16px; }
+.featureBody p { font-size: 12px; line-height: 1.5; margin-top: 7px; }
+.featureBottom { display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-top: auto; }
+.featureBottom > a { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; min-height: 44px; white-space: nowrap; }
+.featureBottom > div { display: flex; gap: 4px; }
+.featureBottom button { width: 44px; height: 44px; border-radius: var(--r-pill); display: grid; place-items: center; }
+.featureBottom button:last-child { background: var(--charcoal); color: var(--ink-on-dark); }
+.featureBottom button:hover { background: var(--copper-bright); color: var(--charcoal); }
+.commitmentCard { padding: 22px; }
+.commitmentCard ul { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 14px; }
+.commitmentCard li { display: flex; align-items: center; gap: 11px; }
+.commitmentCard li > span { width: 25px; height: 25px; border-radius: var(--r-pill); background: var(--charcoal); color: var(--ink-on-dark); display: grid; place-items: center; flex-shrink: 0; }
+.commitmentCard strong { display: block; font-size: 12px; font-weight: 600; }.commitmentCard small { display: block; font-size: 10px; margin-top: 1px; }
+.ctaCard { padding: 22px; display: flex; flex-direction: column; }
+.ctaCard h2 { font-size: clamp(29px, 2.7vw, 40px); font-weight: 400; margin-top: 16px; line-height: 1.02; }.ctaCard h2 span { color: var(--gold); }
+.ctaAction { display: flex; align-items: center; gap: 8px; justify-content: space-between; margin-top: auto; padding-top: 15px; font-size: 11px; }
+.ctaAction > span { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-pill); background: var(--copper-bright); color: var(--charcoal); flex-shrink: 0; transition: rotate .25s; }.ctaCard:hover .ctaAction > span { rotate: 45deg; }
+.heroFoot { display: flex; align-items: center; justify-content: space-between; margin-top: 23px; padding-right: 70px; gap: 20px; font-size: 10px; }
+.heroFoot > a { display: flex; align-items: center; gap: 10px; min-height: 44px; background: var(--glass-strong); border-radius: var(--r-pill); padding: 6px 14px; }.heroFoot > span { font-family: var(--font-mono), monospace; letter-spacing: .08em; background: var(--glass-strong); padding: 5px 10px; border-radius: var(--r-pill); }
+.brandBadge { position: absolute; bottom: 22px; right: 24px; width: 72px; height: 72px; border-radius: var(--r-pill); background: var(--charcoal); color: var(--ink-on-dark); display: grid; place-items: center; border: 1px solid var(--glass-edge-dark); transition: rotate .25s; }.brandBadge svg { width: 35px; height: 35px; }.brandBadge:hover { rotate: -8deg; }
+:global([data-theme=dark]) .sceneShade { background: rgba(27,26,24,.5); }
+:global([data-theme=dark]) .intro { color: var(--ink-on-dark); }
+:global([data-theme=dark]) .eyebrow { background: var(--glass-dark-strong); border-radius: var(--r-pill); padding: 6px 10px; width: fit-content; }
+@keyframes scene-zoom { from { scale: 1; } to { scale: 1.06; } }
+
+@media (min-width: 1700px) { .heroInner { padding-top: 170px; }.heroMain { min-height: 540px; }.mockPosition { max-width: 460px; padding-top: 155px; }.crmCard { padding: 24px; }.crmRow strong { font-size: 13px; }.crmRow { min-height: 62px; }.crmPanel { min-height: 152px; }.bentoRow { margin-top: 48px; }.featuredCard { min-height: 230px; }.featureBody h2 { font-size: 23px; }.featureImage { width: 190px; }.cardOverline { font-size: 10px; }.commitmentCard strong { font-size: 15px; }.commitmentCard small { font-size: 12px; }.hero { max-width: 2100px; margin-inline: auto; } }
+@media (max-width: 1350px) { .heroInner { padding-right: 5%; }.heroMain { gap: 10px; }.intro h1 { font-size: 6.5vw; }.featureImage { width: 110px; }.featuredCard { gap: 12px; }.featureBottom { flex-wrap: wrap; }.bentoRow { grid-template-columns: 1.3fr 1fr .85fr; }.featureBody h2 { font-size: 17px; }.commitmentCard { padding: 20px 16px; }.ctaCard { padding: 20px 18px; }.mockPosition { max-width: 375px; } }
+@media (max-width: 1279px) { .heroInner { padding-inline: 7%; padding-top: 135px; }.intro h1 { font-size: 7.2vw; }.heroMain { grid-template-columns: 1.2fr 1fr; }.keywords { right: 24px; top: 115px; }.description { font-size: 16px; max-width: 36ch; }.heroActions { gap: 12px; }.heroActions :global(.button) { font-size: 12px; gap: 10px; }.processLink { font-size: 12px; gap: 8px; }.crmCard { padding: 16px; }.crmTitle h2 { font-size: 28px; }.featureImage { width: 100px; min-width: 90px; }.bentoRow { gap: 12px; }.recordValue { font-size: 9px; } }
+@media (max-width: 979px) { .heroInner { padding: 130px 7% 24px; }.heroMain { grid-template-columns: 1fr; min-height: 0; gap: 55px; }.intro { max-width: 650px; }.intro h1 { font-size: 80px; }.description { max-width: 45ch; }.mockPosition { padding: 0; max-width: 460px; margin: 0 0 0 auto; }.keywords { top: 540px; left: 7%; right: auto; }.crmCard { padding: 22px; }.crmTitle h2 { font-size: 36px; }.crmRow strong { font-size: 13px; }.recordValue { font-size: 11px; }.crmRow { min-height: 56px; }.crmPanel { min-height: 145px; }.bentoRow { grid-template-columns: 1fr 1fr; margin-top: 40px; gap: 16px; }.featuredCard { grid-column: 1/-1; min-height: 210px; }.featureImage { width: 42%; }.featureBody h2 { font-size: 27px; max-width: 18ch; }.featureBody p { font-size: 14px; }.featureBottom { flex-wrap: nowrap; }.commitmentCard { padding: 24px; }.ctaCard { padding: 24px; }.ctaCard h2 { font-size: 37px; }.commitmentCard strong { font-size: 14px; }.commitmentCard small { font-size: 12px; }.heroFoot > span { display: none; }.scene { object-position: 64% center; }.sceneShade { background: rgba(247,243,236,.22); } }
+@media (max-width: 767px) { .hero { margin: 12px; border-radius: 28px; }.heroInner { padding: 120px 22px 20px; }.heroMain { gap: 48px; }.eyebrow { font-size: 9px; max-width: 35ch; align-items: start; }.eyebrow > span { margin-top: 5px; }.intro h1 { font-size: 44px; letter-spacing: -.035em; margin-top: 23px; white-space: normal; line-height: 1.03; }.description { font-size: 16px; margin-top: 20px; max-width: 100%; padding: 12px; margin-left: -6px; margin-right: -6px; }.heroActions { gap: 14px; }.heroActions :global(.button) { font-size: 13px; }.processLink { font-size: 13px; }.location { font-size: 8px; line-height: 1.8; margin-top: 20px; }.keywords { display: none; }.mockPosition { max-width: none; padding-inline: 0; }.crmCard { padding: 17px; }.crmTitle h2 { font-size: 28px; }.crmRow strong { font-size: 11px; }.crmRow { gap: 7px; padding: 12px 8px; }.recordValue { font-size: 9px; }.crmHeader { font-size: 12px; }.demoTag { font-size: 8px; }.crmTitle { margin-top: 20px; }.crmPanel { min-height: 139px; }.callout { font-size: 7px; }.calloutA { left: -9px; top: -13px; }.calloutB { right: -12px; bottom: 72px; }.calloutC { right: 10px; bottom: -13px; }.bentoRow { display: flex; flex-direction: column; gap: 14px; margin-top: 38px; }.featuredCard { min-height: 230px; gap: 14px; }.featureImage { width: 30%; min-width: 80px; }.featureBody { padding-top: 7px; }.cardOverline { font-size: 7px; gap: 8px; }.featureBody h2 { font-size: 19px; margin-top: 18px; }.featureBody p { font-size: 12px; }.featureBottom { flex-wrap: wrap; gap: 0; }.featureBottom > div { margin-left: auto; }.featureBottom > a { min-width: 100%; }.commitmentCard { padding: 24px; min-height: 220px; }.commitmentCard .cardOverline { font-size: 10px; }.commitmentCard ul { gap: 17px; }.ctaCard { min-height: 230px; padding: 24px; }.ctaCard h2 { font-size: 42px; }.ctaCard .cardOverline { font-size: 9px; }.ctaAction { font-size: 13px; }.heroFoot { margin-top: 22px; min-height: 67px; padding-right: 65px; }.heroFoot > a { font-size: 9px; line-height: 1.5; padding: 9px 12px; }.brandBadge { width: 60px; height: 60px; right: 20px; bottom: 22px; }.brandBadge svg { width: 30px; height: 30px; }.scenePicture { height: 100%; }.scene { object-position: 48% center; }.sceneShade { background: rgba(247,243,236,.4); } }
+@media (prefers-reduced-motion: reduce) { .scene { animation: none; }.featureImage img, .ctaAction > span, .brandBadge { transition: none; } }
